@@ -28,6 +28,7 @@ _Gets translation data from a file and turns it into an array._
 * `string $file`: The file which needs to be parsed
 
 **Returns:**
+
 The parsed array. Should be of the following format:
 ```php
 [
