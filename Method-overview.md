@@ -50,7 +50,7 @@ _Sets a new locale. If not supported, the fallback locale is being used._
 ```php
 public function addLoader(string $format, LoaderInterface $loader): void
 ```
-_Adds support for a specified file format._
+_Adds support for the specified file format._
 
 **Arguments:**
 * `string $format`: The file extension the Loader should be used for
