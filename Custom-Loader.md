@@ -16,7 +16,13 @@ class CustomLoader implements LoaderInterface {
 }
 ```
 
-2. Implement the getContent() method.
+2. Implement the getContent() method. For further information about this method see the method definition below.
+
+After that you only have to make sure that your loader is known to the `Translator` by calling its addLoader method after initialization:
+```php
+$translator = new Translator('en', 'path/to/translations');
+$translator->addLoader('yml', new YamlLoader());
+```
 
 ### getContent
 ```php
